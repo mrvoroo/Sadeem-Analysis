@@ -90,6 +90,7 @@ nav a:hover,nav a:focus-visible{opacity:1;border-color:var(--ac);outline:none}
 .inputs label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
 .inputs input{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);direction:ltr;text-align:right}
 @media(max-width:760px){.inputs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.out .chain{grid-column:1/-1;margin:4px 0 0;padding:0 10px;font-size:14px;line-height:1.9;color:var(--mute)}
 .out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
 .out div{padding:14px 10px 4px}
 .out em{font-style:normal;font-family:"Reem Kufi";font-size:clamp(22px,2.6vw,32px);display:block;line-height:1.1;direction:ltr;text-align:right}
@@ -698,7 +699,8 @@ const calc=()=>{const v=k=>+$('c-'+k).value||0;
  const pr=v('price'),m=v('margin'),n=v('orders'),q=v('qual'),c=v('close'),cv=v('conv');
  if(!q||!c){$('out').innerHTML='';return}
  const cac=per(cv,q,c),bud=cac*n,conv=n/((q/100)*(c/100)),allow=pr*m/100*0.4,rev=pr*n,ok=cac<=allow;
- $('out').innerHTML=[[f(Math.round(conv)),'محادثة محتاجينها'],[f(Math.round(conv*q/100)),'عميل جاد'],[f(Math.round(bud))+' ج','ميزانية الشهر'],[f(Math.round(bud/30))+' ج','في اليوم'],[f(Math.round(cac))+' ج','تكلفة العميل'],[f(Math.round(allow))+' ج','الحد المسموح'],[f(rev)+' ج','الإيراد'],[Math.round(bud/rev*100)+'%','الإعلانات من الإيراد']].map(x=>`<div><em>${x[0]}</em><small>${x[1]}</small></div>`).join('')+`<div class="vd ${ok?'ok':'no'}">${ok?'<strong>مربحة.</strong> تكلفة العميل تحت الحد المسموح، فالميزانية دي تتصرف وتتزود بالتدريج.':'<strong>مش مربحة بالأرقام دي.</strong> لازم تكلفة المحادثة تقل، أو نسبة القفل تزيد، أو السعر يعلى.'}</div>`};
+ const qn=Math.round(conv*q/100),cpq=cv/(q/100);
+ $('out').innerHTML=[[f(Math.round(conv)),'محادثة محتاجينها'],[f(qn),'منهم جادين'],[f(n),'منهم هيشتروا (أوردر)'],[f(Math.round(bud))+' ج','ميزانية الشهر · '+f(Math.round(bud/30))+' ج في اليوم'],[f(Math.round(cac))+' ج','تكلفة الأوردر الواحد'],[f(Math.round(allow))+' ج','أقصى تكلفة نستحملها للأوردر'],[f(rev)+' ج','الإيراد'],[Math.round(bud/rev*100)+'%','الإعلانات من الإيراد']].map(x=>`<div><em>${x[0]}</em><small>${x[1]}</small></div>`).join('')+`<p class="chain">كل محادثة بـ ${f(cv)} ج ← ${f(Math.round(conv))} محادثة = ${f(Math.round(bud))} ج ← ${f(q)}% جادين = ${f(qn)} (العميل الجاد بـ ${f(Math.round(cpq))} ج) ← ${f(c)}% منهم يشتروا = ${f(n)} أوردر ← ${f(Math.round(bud))} ÷ ${f(n)} = <strong>${f(Math.round(cac))} ج للأوردر</strong></p>`+`<div class="vd ${ok?'ok':'no'}">${ok?'<strong>مربحة.</strong> تكلفة الأوردر تحت الحد اللي نستحمله، فالميزانية دي تتصرف وتتزود بالتدريج.':'<strong>مش مربحة بالأرقام دي.</strong> لازم تكلفة المحادثة تقل، أو نسبة القفل تزيد، أو السعر يعلى.'}</div>`};
 const load=k=>{const v=P[k];F.forEach((x,i)=>$('c-'+x[0]).value=v[i+1]);document.querySelectorAll('#pre button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k));calc()};
 $('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b)load(b.dataset.k)});
 $('inp').addEventListener('input',()=>{document.querySelectorAll('#pre button').forEach(b=>b.setAttribute('aria-pressed','false'));calc()});
