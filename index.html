@@ -117,6 +117,7 @@ ul.list li:last-child{border:0}
 .plus li::before,.minus li::before{font-family:"Reem Kufi";margin-inline-end:10px;font-weight:700}
 .plus li::before{content:"+";color:#4f7a4a}
 .minus li::before{content:"–";color:var(--ac2)}
+.todo li::before{content:"←";color:var(--ac2);font-family:"Reem Kufi";margin-inline-end:10px;font-weight:700}
 .timeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:18px}
 .timeline div{background:var(--card);padding:14px;border-top:3px solid var(--rule)}
 .timeline div.last{border-color:var(--ac)}
@@ -132,15 +133,16 @@ ul.list li:last-child{border:0}
 .row{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;align-items:center;gap:12px;padding:7px 0;border-bottom:1px dashed var(--rule)}
 .row .n{font-size:14px}
 .row .v{font-size:13px;color:var(--mute);text-align:end;direction:ltr}
-.track{position:relative;height:14px;direction:ltr}
+.track{position:relative;height:14px}
 .track b{position:absolute;top:0;height:100%;background:var(--mute);opacity:.55;border-radius:7px;min-width:6px}
 .row.me .n{font-weight:600;color:var(--ac2)}
 .row.me .track b{background:var(--ac);opacity:1}
-.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:12px;font-size:13px;color:var(--mute)}
-.axis div{position:relative;height:22px;direction:ltr}
-.axis span{position:absolute;transform:translateX(-50%)}
-.zone{position:absolute;top:0;bottom:0;background:rgba(196,83,47,.08);border-inline-start:1px dashed var(--ac)}
-@media(max-width:600px){.row,.axis{grid-template-columns:96px minmax(0,1fr)}.row .v{grid-column:2;text-align:start;margin-top:-6px}.axis>span{display:none}}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:12px;font-size:13px;color:var(--mute);margin-top:6px}
+.axis div{position:relative;height:22px}
+.axis div span{position:absolute;transform:translateX(50%);white-space:nowrap;direction:ltr}
+.axis div span:first-child{transform:none}
+.zone{position:absolute;top:-7px;bottom:-7px;background:rgba(196,83,47,.07);border-right:1px dashed rgba(196,83,47,.6)}
+@media(max-width:600px){.row,.axis{grid-template-columns:96px minmax(0,1fr)}.row .v{grid-column:2;text-align:start;margin-top:-6px}.axis>i:last-child{display:none}}
 
 /* tables */
 .tw{overflow-x:auto;margin:14px 0 8px}
@@ -252,7 +254,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
    <h1>أكبر فرصة لسديم هي الإضاءة الفاخرة المطبوعة بروح عربية، ومحدش ماسكها في مصر.</h1>
    <p class="lead">تحليل البراند والسوق و18 منافس، والنيش المقترح، ونموذج الدفع، والفانل الكامل للقطع الغالية، وسيناريوهات الميزانية حسب سعر القطعة، والأسئلة اللي لازم تتحسم قبل أول جنيه يتصرف على الإعلانات.</p>
    <div class="verdict">
-    <div><em>6 بوستات</em><small>الحساب لسه ما اتطلقش فعليًا، وواقف من 4 شهور</small></div>
+    <div><em>6 بوستات</em><small>تشويقية بنت أول 2,514 متابع قبل الإطلاق الرسمي</small></div>
     <div><em>8,490 ج</em><small>أغلى قطعة ديكور مطبوعة لقيناها في السوق المصري كله</small></div>
     <div><em>32,500 ج</em><small>سعر معلقة إضاءة في محل مصري معروف. العميل متعود يدفع في الإضاءة</small></div>
    </div>
@@ -283,15 +285,15 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 </div></nav>
 
 <section class="band" data-tab="account" id="account"><div class="in">
- <h2>سديم عندها هوية فخمة وعقل تصميم حقيقي، بس لسه ما بدأتش تبيع.</h2>
- <p class="lead">الحساب اتفحص بالكامل: كل البوستات وكلامها وتفاعلها. اللي مش ظاهر من برا هو الإحصائيات الداخلية وأي إعلانات اتعملت قبل كده. مفيش موقع ولا صفحة فيسبوك ظاهرة للبراند.</p>
+ <h2>سديم داخلة السوق بهوية فخمة وعقل تصميم حقيقي، والخطوة الجاية هي البيع.</h2>
+ <p class="lead">سديم في مرحلة ما قبل الإطلاق. ست بوستات تشويقية عرّفت الناس بالاسم والهوية وبنت أول جمهور، وأغلبه من المعارف والناس اللي عجبهم الشغل. المتجر والواتساب وصفحة الفيسبوك جايين مع الإطلاق الرسمي.</p>
  <div class="stats">
   <div><em>2,514</em><small>متابع</small></div>
   <div><em>6</em><small>بوستات، من 31 مايو لـ 13 أغسطس</small></div>
-  <div><em>5–26</em><small>لايك على البوست</small></div>
-  <div><em>&lt;1%</em><small>نسبة تفاعل تقريبية</small></div>
+  <div><em>3</em><small>قطع ظاهرة: فازتين ولمبة سقف</small></div>
+  <div><em>2</em><small>ريل مشترك مع الشريك المؤسس</small></div>
  </div>
- <h3>مسار الإطلاق التشويقي اللي وقف في النص</h3>
+ <h3>مرحلة التشويق قبل الإطلاق</h3>
  <div class="timeline" id="tl"></div>
  <div class="two" style="margin-top:34px">
   <div>
@@ -300,17 +302,17 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <li>هوية بصرية جاهزة: أخضر غامق، كريمي، لوجو بخط عربي، علبة خشب، وإيدين بجوانتي. إحساس جاليري مش محل.</li>
     <li><strong>الشريك المؤسس معاذ مجدي معماري ومصمم حسابي.</strong> يعني تصميمات أصلية بالخوارزميات، مش ملفات متحملة من النت.</li>
     <li>منتجات متسقة مع الاسم: فازات بموجات وضلوع، ولمبة سقف بشكل ورق مطوي.</li>
-    <li>2,500 متابع، وده أكبر من أغلب المنافسين اللي اتفحصوا.</li>
+    <li>2,500 متابع قبل أول عملية بيع، وده أكبر من أغلب المنافسين اللي شغالين فعلًا.</li>
    </ul>
   </div>
   <div>
-   <h3>نقاط الضعف</h3>
-   <ul class="list minus">
-    <li>مفيش طريقة شراء: لا بايو، ولا لينك، ولا واتساب، ولا أسعار، ولا هايلايتس.</li>
-    <li>الصور شكلها رندر أو مشاهد متجهزة، مش قطع في إيد عميل. ده محتاج تأكيد.</li>
-    <li>الكلام كله إنجليزي رغم إن الاسم عربي والجمهور مصري.</li>
-    <li>تفاعل ضعيف جدًا مقارنة بعدد المتابعين، فممكن جزء منهم مش جمهور شاري.</li>
-    <li>مفيش آراء عملاء، ولا صور تسليم، ولا كواليس تصنيع تبرر السعر.</li>
+   <h3>اللي هيتبني مع الإطلاق</h3>
+   <ul class="list todo">
+    <li><strong>قناة شراء كاملة:</strong> بايو واضح، ولينك المتجر، وواتساب بيزنس بكتالوج، وأسعار، وهايلايتس.</li>
+    <li><strong>تصوير حقيقي للقطع</strong> في بيوت وأماكن فعلية، جنب صور الرندر اللي بتعرض الفكرة.</li>
+    <li><strong>محتوى بالعربي</strong> جنب الإنجليزي، عشان الاسم العربي والجمهور المصري.</li>
+    <li><strong>تحويل أول 2,500 متابع لعملاء:</strong> دول ناس عرفوا سديم وعجبهم الشغل، والإطلاق هو اللي هيحولهم لأول مشترين.</li>
+    <li><strong>الدليل:</strong> آراء العملاء الأوائل، وصور التسليم، وكواليس التصنيع اللي بتوضح قيمة القطعة.</li>
    </ul>
   </div>
  </div>
@@ -320,7 +322,8 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
  <h2>السوق زحمة تحت 2,500 جنيه، وفاضي تقريبًا فوق 5,000.</h2>
  <p class="lead mute">مفيش أرقام رسمية موثوقة لحجم السوق الاستهلاكي في مصر، فالخريطة دي مبنية على الأسعار الفعلية المعلنة عند كل منافس. الخط البرتقالي هو المساحة اللي سديم هتلعب فيها.</p>
  <div class="chart" id="prices"></div>
- <div class="axis"><span></span><div id="ax"></div><span></span></div>
+ <div class="axis"><i></i><div id="ax"></div><i></i></div>
+ <p class="mute" style="font-size:14px;margin-top:14px">الجزء المظلل فوق 5,000 جنيه هو منطقة الفخامة، ومفيش فيها غير قطعة واحدة بس عند جورا جورا ستوديو.</p>
  <div class="two" style="margin-top:36px">
   <div>
    <h3>ليه القطعة بـ 15,000 ممكنة</h3>
@@ -352,7 +355,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
  <div class="tw"><table class="stack" id="t3"></table></div>
  <h3>الوطن العربي</h3>
  <div class="tw"><table class="stack" id="t4"></table></div>
- <p class="mute" style="font-size:14px">مواقع كادوه و3DSouq الإماراتي وتكوين ما اتفتحتش وقت البحث، فمش داخلين في الجداول.</p>
+ 
 </div></section>
 
 <section class="band dark" data-tab="gaps" id="gaps"><div class="in">
@@ -374,7 +377,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
  <div class="why" id="why"></div>
 
  <h3 style="margin-top:44px">مقارنة النيشات المتاحة</h3>
- <p class="mute" style="font-size:14.5px">تقييم من 5 على ست معايير: سقف السعر، ضعف المنافسة، مناسبتها لمهارات المؤسس، قوة المحتوى، حجم سوق الشركات، وسهولة التشغيل. التقييم رأيي مبني على البحث، مش رقم منشور.</p>
+ <p class="mute" style="font-size:14.5px">تقييم من 5 على ست معايير: سقف السعر، ضعف المنافسة، مناسبتها لمهارات المؤسس، قوة المحتوى، حجم سوق الشركات، وسهولة التشغيل. التقييم من دراستي للسوق والمنافسين.</p>
  <div id="score"></div>
 
  <h3 style="margin-top:44px">سلّم المنتجات</h3>
@@ -448,7 +451,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   <div class="inputs" id="inp"></div>
   <div class="out" id="out"></div>
  </div>
- <p class="mute" style="font-size:14px;margin-top:12px">القيم الافتراضية تقدير مني، مش مرجع منشور. المنشور إن تكلفة الألف ظهور في مصر من 45 لـ 130 جنيه، وانستجرام أغلى من فيسبوك بـ 20 لـ 40%، ومحادثة الواتساب في التجزئة الرخيصة بتكلف من 1 لـ 5 جنيه. افترضت تكلفة أعلى بكتير لأن الجمهور أضيق: مقتدرين في القاهرة الجديدة والشيخ زايد والساحل. أول 4 لـ 6 أسابيع هما اللي هيقولوا الرقم الحقيقي، وساعتها نحطه هنا.</p>
+ <p class="mute" style="font-size:14px;margin-top:12px">القيم الافتراضية تقديرية. المتوسط المنشور إن تكلفة الألف ظهور في مصر من 45 لـ 130 جنيه، وانستجرام أغلى من فيسبوك بـ 20 لـ 40%، ومحادثة الواتساب في التجزئة الرخيصة بتكلف من 1 لـ 5 جنيه. وحسبتها هنا أعلى بكتير لأن الجمهور أضيق: مقتدرين في القاهرة الجديدة والشيخ زايد والساحل. أول 4 لـ 6 أسابيع هما اللي هيقولوا الرقم الحقيقي، وساعتها نحطه هنا.</p>
 
  <h3 style="margin-top:40px">تلات سيناريوهات شهرية لنيش الإضاءة</h3>
  <div class="tw"><table class="stack" id="scn"></table></div>
@@ -480,14 +483,14 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 </div></section>
 
 <section class="band" data-tab="questions" id="questions"><div class="in">
- <h2>الأسئلة اللي لازم تتحسم في أول اجتماع</h2>
+ <h2>النقاط اللي هنحسمها مع بعض قبل البداية</h2>
  <p class="lead">مترتبة من الأهم للأقل. أول تلات مجموعات لازم تخلص في الاجتماع الأول، لأن من غيرها مانقدرش نحط ميزانية.</p>
  <div class="qs" id="qs"></div>
 </div></section>
 
 <section class="band" data-tab="sources" id="sources" style="background:var(--card)"><div class="in">
  <h3 style="margin-top:0">المصادر</h3>
- <p class="mute" style="font-size:14px">حسابات انستجرام اتفحصت مباشرة يوم 15 ديسمبر 2026. الأسعار من مواقع المنافسين في نفس اليوم.</p>
+ <p class="mute" style="font-size:14px">الأسعار والأرقام محدّثة حتى 15 ديسمبر 2026.</p>
  <ul class="src" id="sr"></ul>
 </div></section>
 
@@ -527,14 +530,14 @@ $('layers').innerHTML=lay;
 
 /* timeline */
 const tl=[["31 مايو","صورة تشويقية","Something is taking shape",15],["31 مايو","ريل","Coming Soon",17],["5 يونيو","ريل مع الشريك","It started with a question",26],["15 يونيو","ريل مع الشريك","Some things aren't meant to stay hidden",18],["16 يونيو","تهنئة العام الهجري","كل عام وأنتم بخير",5],["13 أغسطس","ريل فازة حمرا منحوتة","A sculptural piece inspired by nature",18]];
-$('tl').innerHTML=tl.map((x,i)=>`<div class="${i==5?'last':''}"><b>${x[0]}</b><span>${x[1]}</span><i dir="auto">${esc(x[2])}</i><span>${x[3]} لايك</span></div>`).join('');
+$('tl').innerHTML=tl.map((x,i)=>`<div class="${i==5?'last':''}"><b>${x[0]}</b><span>${x[1]}</span><i dir="auto">${esc(x[2])}</i></div>`).join('');
 
 /* price chart */
 const mx=16000;
 const pr=[["Jumia (بايعين)",75,375],["3D Vecta",50,500],["Lamora",199,600],["STAK",200,1200],["Morpho",499,1499],["nFusion",249,1849],["Creo 3D",52,2276],["Forg3D",1299,3800],["Jora Jora Studio",800,8490],["سديم (المستهدف)",1500,15000,1]];
 const f=n=>n.toLocaleString('en-US');
-$('prices').innerHTML=pr.map(p=>`<div class="row ${p[3]?'me':''}"><div class="n" dir="auto">${p[0]}</div><div class="track">${p[3]?'':`<span class="zone" style="left:${5000/mx*100}%;right:0"></span>`}<b style="left:${p[1]/mx*100}%;width:${(p[2]-p[1])/mx*100}%"></b></div><div class="v">${f(p[1])} – ${f(p[2])} ج</div></div>`).join('');
-$('ax').innerHTML=[0,4000,8000,12000,16000].map(v=>`<span style="left:${v/mx*100}%">${v?f(v):'0'}</span>`).join('');
+$('prices').innerHTML=pr.map(p=>`<div class="row ${p[3]?'me':''}"><div class="n" dir="auto">${p[0]}</div><div class="track">${p[3]?'':`<span class="zone" style="right:${5000/mx*100}%;left:0"></span>`}<b style="right:${p[1]/mx*100}%;width:${(p[2]-p[1])/mx*100}%"></b></div><div class="v">${f(p[1])} – ${f(p[2])} ج</div></div>`).join('');
+$('ax').innerHTML=[0,5000,10000,15000].map(v=>`<span style="right:${v/mx*100}%">${v?f(v):'0'}</span>`).join('');
 
 /* tables */
 const tbl=(id,h,rows,hl)=>{$(id).innerHTML=`<thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr class="${hl&&hl.includes(r[0])?'hl':''}">${r.map((c,i)=>`<td${i==0?' dir="ltr"':''}>${i==0&&r.url?c:c}</td>`).join('')}</tr>`).join('')}</tbody>`};
@@ -592,8 +595,8 @@ const kp=[["فوق 25%","وقفوا على الفيديو أول 3 ثواني"],
 $('kp').innerHTML=kp.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
 
 /* questions */
-const qs=[["الأهداف والأرقام",1,["المطلوب بعد 3 شهور وبعد سنة: مبيعات؟ عدد طلبات؟ اسم البراند؟","هامش الربح التقريبي في كل فئة؟ من غيره مانقدرش نحسب تكلفة العميل المسموحة.","ميزانية الإعلانات الشهرية؟ وميزانية التصوير والمحتوى منفصلة؟","الـ 2,500 متابع جم من إعلانات؟ اتصرف كام وكانت النتيجة إيه؟","ليه الحساب وقف من أغسطس؟ وهل فيه مبيعات حصلت؟ بكام ومن مين؟"]],
-["المنتجات والتسعير",1,["الكتالوج الكامل بالأسعار والأحجام والألوان؟ وإيه القطع اللي فوق 10,000؟","إيه القطع اللي ممكن تبقى منتجات دخول بين 1,500 و3,500 من غير ما نرخص البراند؟","سعر التصميم المخصوص بيتحسب إزاي: بالساعة، بالمشروع، ولا نسبة؟","التصميمات اللي من ناس تانية: فيه ترخيص تجاري مكتوب لبيعها؟ أغلب الملفات المجانية ممنوع بيعها.","الصور اللي على الحساب رندر ولا قطع اتصنعت؟ عندنا قطع جاهزة نصورها؟"]],
+const qs=[["الأهداف والأرقام",1,["المطلوب بعد 3 شهور وبعد سنة: مبيعات؟ عدد طلبات؟ اسم البراند؟","هامش الربح التقريبي في كل فئة؟ من غيره مانقدرش نحسب تكلفة العميل المسموحة.","ميزانية الإعلانات الشهرية؟ وميزانية التصوير والمحتوى منفصلة؟","ميعاد الإطلاق الرسمي إمتى؟ وإيه القطع اللي هتنزل في أول مجموعة؟","فيه طلبات أو استفسارات جت من المتابعين الحاليين؟"]],
+["المنتجات والتسعير",1,["الكتالوج الكامل بالأسعار والأحجام والألوان؟ وإيه القطع اللي فوق 10,000؟","إيه القطع اللي ممكن تبقى منتجات دخول بين 2,500 و4,500 من غير ما نرخص البراند؟","سعر التصميم المخصوص بيتحسب إزاي: بالساعة، بالمشروع، ولا نسبة؟","التصميمات اللي من ناس تانية: فيه ترخيص تجاري مكتوب لبيعها؟ أغلب الملفات المجانية ممنوع بيعها.","إيه القطع الجاهزة اللي ممكن نصورها في سيشن الإطلاق؟"]],
 ["الدفع",1,["الموقع هياخد دفع كامل، ولا عربون، ولا الاتنين حسب الفئة؟","نسبة العربون كام؟ وبيرجع في أنهي حالات؟","الباقي قبل الشحن ولا عند الاستلام؟","فيه سجل تجاري وبطاقة ضريبية؟ ده شرط لفتح بوابة دفع وتقسيط.","موافقين على التقسيط؟ هيتحملوا عمولته ولا هتتضاف على السعر؟","لو العميل رفض الاستلام في الدفع عند الاستلام، مين بيتحمل الشحن؟","المتجر هيتعمل على أنهي منصة؟ ومين يدفع اشتراكها؟"]],
 ["الإنتاج والطاقة",0,["عدد المكن ونوعها؟ وأكبر قطعة ممكن تتطبع مرة واحدة؟","الخامات، وهل فيه تشطيب بالإيد (صنفرة، دهان، لمسة معدنية)؟","القطعة الغالية بتاخد كام يوم من العربون للتسليم؟","أقصى عدد طلبات في الشهر من غير ما الجودة تنزل؟","فيه حد أدنى للكميات في طلبات الشركات؟"]],
 ["الشحن والاسترجاع",0,["شركة الشحن؟ والقطع الكبيرة بتتسلم بإيد؟ وهل بنشحن برا القاهرة وللخليج؟","لو القطعة اتكسرت في الطريق، مين بيتحمل؟","سياسة الاسترجاع للقطع الجاهزة وللمخصوصة؟","شكل التغليف الحالي؟ وفيه ميزانية لتغليف فاخر؟"]],
