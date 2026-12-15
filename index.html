@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="logo.png">
 <title>سديم: السوق والخطة</title>
-<meta name="claude:search" content="تقرير مقسم لتابات فيه النيش المقترح (إضاءة بارامترية بروح عربية) وصور أول مجموعة إضاءة (فانوس، قمرية، مشكاة، شمسية، قبة) مع تبويب كتالوج لكل قطعة: تقرير استراتيجي عن براند سديم للطباعة ثلاثية الأبعاد في مصر: تحليل الحساب، السوق، المنافسين، نموذج الدفع، الفانل، والأسئلة قبل بداية الشغل. صفحة عربية بخلفية خضراء داكنة ولون كريمي، وفي أولها رسمة فازة نحتية بطبقات طباعة.">
+<meta name="claude:search" content="تقرير مقسم لتابات فيه النيش المقترح (إضاءة بارامترية بروح عربية) وصور أول مجموعة إضاءة (فانوس، قمرية، مشكاة، شمسية، قبة) وأمثلة للمعلقة والثريا والتشكيلة مع تبويب كتالوج لكل قطعة: تقرير استراتيجي عن براند سديم للطباعة ثلاثية الأبعاد في مصر: تحليل الحساب، السوق، المنافسين، نموذج الدفع، الفانل، والأسئلة قبل بداية الشغل. صفحة عربية بخلفية خضراء داكنة ولون كريمي، وفي أولها رسمة فازة نحتية بطبقات طباعة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet">
@@ -255,8 +255,10 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 .gal figcaption{padding:12px 14px 14px;font-size:14px;color:#cfcab8;line-height:1.5}
 .gal figcaption a{display:inline-flex;align-items:center;gap:6px;font-family:"Reem Kufi";font-size:22px;color:var(--cr);text-decoration:none;border-bottom:2px solid var(--ac);margin-bottom:4px}
 .gal figcaption a:hover,.gal figcaption a:focus-visible{color:#f2a27f;outline:none}
+.lx{grid-template-columns:repeat(3,minmax(0,1fr))}.lx figure,.lx figure:nth-child(n){grid-column:auto}
+.gal .tg{display:block;font-family:"Reem Kufi";font-size:17px;color:#f2a27f;margin-bottom:4px}
 .gal figure.hit{box-shadow:0 0 0 3px var(--ac)}
-@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure,.gal figure:nth-child(4),.gal figure:nth-child(5){grid-column:span 1}.gal figure:last-child{grid-column:1/-1}}
+@media(max-width:820px){.gal.lx{grid-template-columns:1fr}.gal:not(.lx){grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure,.gal figure:nth-child(4),.gal figure:nth-child(5){grid-column:span 1}.gal figure:last-child{grid-column:1/-1}}
 #col button{font:inherit;color:var(--cr);font-weight:600;background:none;border:0;padding:0;cursor:pointer;border-bottom:1px dashed var(--ac);min-height:32px}
 #col button:hover,#col button:focus-visible{color:#f2a27f;outline:none}
 .cat{background:#efe6d6;color:#1c2219}
@@ -268,13 +270,13 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 .cat dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:20px 0 0;font-size:15px}
 .cat dt{color:#5c6455}.cat dd{margin:0}
 .cat .scene{display:inline-flex;gap:8px;margin-top:22px;color:#2b3a2a;font-weight:600;text-decoration:none;border-bottom:2px solid #c4532f;padding-bottom:2px}
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
 .strip a{display:block;text-decoration:none;color:inherit;background:#f7f1e6;outline-offset:3px}
 .strip a[aria-current]{outline:3px solid #c4532f}
 .strip img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .strip span{display:block;padding:8px 10px;font-family:"Reem Kufi";font-size:17px}
 .cat .note{font-size:13.5px;color:#5c6455;margin-top:14px}
-@media(max-width:760px){.cat .ph{grid-template-columns:1fr}.cat .ph img{max-height:none}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.cat .ph{grid-template-columns:1fr}.cat .ph img{max-height:none}.strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.gal figure{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -416,6 +418,8 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 
  <h3 style="margin-top:44px">سلّم المنتجات</h3>
  <div class="ladder" id="ladder"></div>
+ <p class="mute" style="font-size:14.5px;margin-top:26px">مثال لكل نوع، عشان الفرق يبان: المعلقة لمبة واحدة متعلقة، الثريا قطعة كبيرة لسقف عالي، والتشكيلة مجموعة قطع بتشتغل مع بعض.</p>
+ <div class="gal lx" id="tiers"></div>
 
  <div class="two" style="margin-top:44px">
   <div>
@@ -441,7 +445,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 
 <section class="band cat" data-tab="catalog" id="catalog"><div class="in">
  <div class="ph" id="ph"></div>
- <h3 style="margin-top:48px">باقي المجموعة</h3>
+ <h3 style="margin-top:48px">كل القطع</h3>
  <div class="strip" id="strip"></div>
  <p class="note">صور تصورية للمفهوم قبل النموذج الأول. المقاسات والأسعار مبدئية، والتصميم النهائي عند الشريك المؤسس.</p>
 </div></section>
@@ -678,10 +682,15 @@ const PR=[
  {id:"qamariya",n:"قمرية",t:"أباجورة مكتب",d:"الغطا مخرّم بنقش القمريات، الشبابيك الجبس الملونة في بيوت القاهرة القديمة. الفتحات بتكبر كل ما تنزل لتحت، والقاعدة مضلعة ومبرومة.",pr:"2,500 – 4,500 ج",sz:"حوالي 42 سم ارتفاع",m:"غطا برتقالي محروق وقاعدة خضرا، PLA مطفي",u:"المكتب، الكومودينو، ركن القراية"},
  {id:"mishkah",n:"مشكاة",t:"معلقة السفرة",d:"شكل قبة مشكاة الجامع بعد ما اتفتحت، بضلوع ملفوفة وشبكة بتتحول لنجوم عربي عند الحافة. لما تنور بترسم دايرة نقوش على السقف كله. ده المنتج الأساسي.",pr:"7,000 – 15,000 ج",sz:"حوالي 65 سم عرض",m:"PLA مطفي كريمي، مطبوعة أجزاء وبتتجمع",u:"السفرة، الريسبشن، ترابيزة الكافيه"},
  {id:"shamsiya",n:"شمسية",t:"أبليك حيطة",d:"قرص فيه ستاشر ضلع ملفوفين حوالين مركز زي الشمسة في الكتب والسقوف القديمة. النور بيطلع من ورا ويرسم أشعة شمس على الحيطة.",pr:"التسعير بعد أول نموذج",sz:"حوالي 35 سم قطر",m:"PLA مطفي برتقالي محروق",u:"الطرقة، جنب السلم، حيطة الريسبشن"},
- {id:"qubba",n:"قبة",t:"ثريا كبيرة",d:"قبة متدرجة من مئات الخلايا المطبوعة، كل خلية متلفة بزاوية محسوبة بالخوارزمية فالسطح كله بيتموج. القطعة اللي بتتصور وبتبيع اسم البراند.",pr:"20,000 – 45,000 ج",sz:"حوالي 140 سم عرض",m:"وحدات PLA مطفي عاجي بتتركب في الموقع",u:"ريسبشن الفنادق، الفيلل بارتفاع دورين، المطاعم"}];
-$('col').innerHTML=PR.map(x=>`<li><button type="button" data-go="${x.id}">${x.n}</button>: ${x.t}، ${x.u.split('،')[0]}</li>`).join('');
+ {id:"qubba",n:"قبة",t:"ثريا كبيرة",d:"قبة متدرجة من مئات الخلايا المطبوعة، كل خلية متلفة بزاوية محسوبة بالخوارزمية فالسطح كله بيتموج. القطعة اللي بتتصور وبتبيع اسم البراند.",pr:"20,000 – 45,000 ج",sz:"حوالي 140 سم عرض",m:"وحدات PLA مطفي عاجي بتتركب في الموقع",u:"ريسبشن الفنادق، الفيلل بارتفاع دورين، المطاعم"},
+ {id:"siraj",n:"سراج",tier:"معلقة",x:"لمبة واحدة متعلقة من السقف بسلك، فوق السفرة أو جزيرة المطبخ أو البار. ممكن تتركب لوحدها أو تلاتة جنب بعض.",t:"معلقة على شكل نقطة",d:"معلقة على شكل نقطة مية، برة أخضر غامق وجوة برتقالي، فلما تنور النقش بيطلع برتقالي. بتتباع لوحدها أو تلاتة فوق جزيرة المطبخ.",pr:"7,000 – 15,000 ج",sz:"حوالي 28 سم عرض و45 سم طول",m:"PLA مطفي أخضر من برة وبرتقالي من جوة",u:"جزيرة المطبخ، البار، السفرة"},
+ {id:"iqd",n:"عِقد",tier:"ثريا",x:"قطعة كبيرة واحدة فيها أكتر من طبقة أو مصدر نور، بتملا سقف عالي زي صالة بدورين أو ريسبشن فندق.",t:"ثريا تلات حلقات",d:"تلات حلقات فوق بعض زي العقد، كل حلقة فيها نقش نجوم ملفوف ووصلات برتقالي. معمولة للصالات العالية والسلالم.",pr:"20,000 – 45,000 ج",sz:"حوالي 110 سم عرض",m:"حلقات PLA مطفي عاجي ووصلات برتقالي",u:"صالة بدورين، جنب السلم، ريسبشن"},
+ {id:"kawkaba",n:"كوكبة",tier:"تشكيلة",x:"مجموعة معلقات صغيرة متعلقة على ارتفاعات مختلفة بتشتغل كقطعة واحدة. بتتصمم على مقاس المكان، وده اللي بنبيعه للمطاعم والفنادق.",t:"تشكيلة نجوم معلقة",d:"نجوم مطبوعة صغيرة متعلقة على ارتفاعات مختلفة، كريمي وبرتقالي، بتعمل سحابة نور فوق المكان كله. عدد النجوم والارتفاعات بيتحدد على مقاس السقف.",pr:"20,000 – 45,000 ج للتشكيلة",sz:"النجمة حوالي 20 سم، والتشكيلة على مقاس المكان",m:"PLA مطفي كريمي وبرتقالي",u:"مطاعم، كافيهات، لوبي فنادق، سلالم"}];
+const C5=PR.slice(0,5),TX=PR.slice(5);
+$('tiers').innerHTML=TX.map(x=>`<figure id="pc-${x.id}"><img src="img/${x.id}-scene.jpg" alt="${x.tier}: ${x.n} في مكانها" loading="lazy"><figcaption><span class="tg">يعني إيه ${x.tier}؟</span>${x.x}<br><a href="#catalog-${x.id}">${x.n} ←</a> ${x.t}</figcaption></figure>`).join('');
+$('col').innerHTML=C5.map(x=>`<li><button type="button" data-go="${x.id}">${x.n}</button>: ${x.t}، ${x.u.split('،')[0]}</li>`).join('');
 $('col').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=$('pc-'+b.dataset.go);f.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});document.querySelectorAll('.gal figure').forEach(g=>g.classList.toggle('hit',g==f));f.querySelector('a').focus({preventScroll:true})});
-$('gal').innerHTML=PR.map(x=>`<figure id="pc-${x.id}"><img src="img/${x.id}-scene.jpg" alt="${x.n}: ${x.t} منورة في مكانها" loading="lazy"><figcaption><a href="#catalog-${x.id}">${x.n} ←</a><br>${x.t}. ${x.pr}</figcaption></figure>`).join('');
+$('gal').innerHTML=C5.map(x=>`<figure id="pc-${x.id}"><img src="img/${x.id}-scene.jpg" alt="${x.n}: ${x.t} منورة في مكانها" loading="lazy"><figcaption><a href="#catalog-${x.id}">${x.n} ←</a><br>${x.t}. ${x.pr}</figcaption></figure>`).join('');
 const cat=id=>{const x=PR.find(p=>p.id==id)||PR[0];
  $('ph').innerHTML=`<img src="img/${x.id}-catalog.jpg" alt="${x.n}: صورة كتالوج على خلفية سادة"><div><p class="kick">${x.t}</p><h2>${x.n}</h2><p class="pr">${x.pr}</p><p>${x.d}</p><dl><dt>المقاس</dt><dd>${x.sz}</dd><dt>الخامة</dt><dd>${x.m}</dd><dt>مكانها</dt><dd>${x.u}</dd></dl><a class="scene" href="#niche" data-back="${x.id}">شوفها في المكان ←</a></div>`;
  $('strip').innerHTML=PR.map(p=>`<a href="#catalog-${p.id}" ${p.id==x.id?'aria-current="true"':''}><img src="img/${p.id}-catalog.jpg" alt="" loading="lazy"><span>${p.n}</span></a>`).join('')};
